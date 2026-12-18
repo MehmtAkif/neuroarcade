@@ -2,6 +2,8 @@
 
 **7 beyin alanında 30 zihin oyunu.** Siyah temalı, telefonda ve bilgisayarda çalışan, çevrimdışı kullanılabilen bir tarayıcı uygulaması.
 
+**Canlı:** https://mehmtakif.github.io/neuroarcade/ (kurulum gerekmez; telefonda "Ana ekrana ekle" ile uygulama gibi açılır)
+
 Hafıza, hız, dikkat, esneklik, problem çözme, matematik ve kelime becerilerini kısa oyunlarla çalıştırır. Hesap, reklam ve takip yoktur; tüm veriler tarayıcıda saklanır.
 
 ## Ekranlar
