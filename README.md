@@ -4,6 +4,8 @@
 
 **Canlı:** https://mehmtakif.github.io/neuroarcade/ (kurulum gerekmez; telefonda "Ana ekrana ekle" ile uygulama gibi açılır)
 
+**Demo videosu (YouTube, 78 sn):** https://youtu.be/Orsx3TeuPWY
+
 Hafıza, hız, dikkat, esneklik, problem çözme, matematik ve kelime becerilerini kısa oyunlarla çalıştırır. Hesap, reklam ve takip yoktur; tüm veriler tarayıcıda saklanır.
 
 ## Ekranlar
